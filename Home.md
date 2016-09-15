@@ -5,3 +5,4 @@ This is a custom OAuth 2.0 Authorizer written in NodeJS, with support for the th
 
 This authorizer verifies the **<<** _Google || Facebook || Amazon_ **>>** token and builds a policy to be cached into API Gateway.
 
+[http://expansellc-wiki.s3-website-us-west-2.amazonaws.com/authorizer/Lambda_Authorizer.svg](Expanse LLC Images)
